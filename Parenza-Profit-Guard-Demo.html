@@ -1,1 +1,125 @@
-
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24133D">
+<title>دموی تعاملی سپر سود پرنزا</title>
+<style>
+:root{--ink:#24133D;--purple:#7738E8;--lilac:#B99AFF;--pink:#F34FAE;--gold:#D4AF62;--paper:#F8F7FF;--muted:#756b86;--line:#e9e2f4;--green:#16845b;--red:#c34455}
+*{box-sizing:border-box}body{margin:0;background:#f5f2fa;color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.7}
+header{background:linear-gradient(115deg,#24133D,#4a2482 70%,#7738E8);color:white;padding:24px max(18px,calc((100% - 1120px)/2)) 30px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.brand{font-size:20px;font-weight:800}.brand small{display:block;font-size:11px;opacity:.75;letter-spacing:.5px;direction:ltr;text-align:right}
+.tag{border:1px solid #ffffff55;border-radius:30px;padding:5px 12px;font-size:11px;color:#f5eaff}
+.hero{max-width:1120px;margin:26px auto 0}.hero h1{font-size:clamp(24px,4vw,36px);margin:0 0 7px}.hero p{margin:0;color:#e8dcff;max-width:700px}
+main{max-width:1120px;margin:22px auto;padding:0 16px 50px}.notice{background:#fff8e8;border:1px solid #f0dfb7;color:#715521;border-radius:12px;padding:10px 14px;font-size:12px;margin-bottom:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab{border:1px solid var(--line);background:white;color:var(--ink);padding:10px 16px;border-radius:10px;cursor:pointer;font:inherit;font-size:13px}.tab.active{background:var(--purple);color:white;border-color:var(--purple)}
+.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 5px 20px #35205c08}.stat{grid-column:span 3}.stat .label{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:5px}.section{grid-column:span 12}.half{grid-column:span 6}.third{grid-column:span 4}
+h2{font-size:18px;margin:0 0 13px}h3{font-size:14px;margin:0 0 10px}
+.muted{color:var(--muted);font-size:12px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;font-size:12px;color:#514763;margin-bottom:5px}input,select{width:100%;border:1px solid #ddd4eb;border-radius:9px;padding:11px;background:#fff;color:var(--ink);font:inherit;font-size:14px;outline:none}input:focus,select:focus{border-color:var(--purple);box-shadow:0 0 0 3px #7738e818}
+button.primary,.action{background:var(--purple);border:0;color:white;border-radius:9px;padding:11px 16px;font:inherit;cursor:pointer}.secondary{background:#f1eaff;color:var(--purple);border:1px solid #e4d6ff;border-radius:9px;padding:9px 13px;font:inherit;cursor:pointer}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.result{background:#f8f5ff;border:1px solid #e9defc;border-radius:13px;padding:14px;margin-top:14px}.resultgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.resultgrid div{font-size:11px;color:var(--muted)}.resultgrid b{display:block;font-size:19px;color:var(--ink);margin-top:3px}
+.good{color:var(--green)!important}.bad{color:var(--red)!important}.warning{font-size:12px;padding:9px 12px;border-radius:9px;margin-top:10px;background:#fff0f1;color:#a52e40}.success{background:#eaf8f1;color:#126b4b}
+.range-row{display:flex;justify-content:space-between;font-size:12px;margin:12px 0 4px}.range{width:100%;accent-color:var(--purple)}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:570px}th,td{text-align:right;padding:11px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600;background:#fbfaff}td b{font-size:13px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+.pill{display:inline-block;border-radius:30px;padding:3px 9px;font-size:10px;background:#eaf8f1;color:#126b4b}.pill.bad{background:#fff0f1;color:#a52e40!important}
+.bar{height:8px;background:#eee8f7;border-radius:9px;overflow:hidden;margin-top:7px}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--pink));border-radius:9px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+@media(max-width:760px){.stat{grid-column:span 6}.half,.third{grid-column:span 12}.hero{margin-top:20px}.resultgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.fields{grid-template-columns:1fr}.stat strong{font-size:21px}.tab{flex:1;padding:9px 7px;font-size:11px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">سپر سود پرنزا<small>PARENZA PROFIT GUARD</small></div><span class="tag">دموی تعاملی مستقل · نسخه نمایشی</span></div>
+ <div class="hero"><h1>قبل از تخفیف، سودت را حساب کن!</h1><p>هزینه‌ها را وارد کن، سود تقریبی محصولت را ببین و قبل از ارائه تخفیف، اثر آن را روی سودآوری بررسی کن.</p></div>
+</header>
+<main>
+ <div class="notice">توجه: این محیط صرفاً دموی نمایشی مستقل است و به WordPress یا فروشگاه WooCommerce واقعی متصل نیست. همه محصولات و اعداد اولیه، نمونه هستند.</div>
+ <nav class="tabs" aria-label="بخش‌ها">
+  <button class="tab active" data-tab="dashboard">داشبورد</button>
+  <button class="tab" data-tab="calculator">محاسبه سود</button>
+  <button class="tab" data-tab="discount">شبیه‌ساز تخفیف</button>
+  <button class="tab" data-tab="products">محصولات نمونه</button>
+  <button class="tab" data-tab="reports">گزارش‌ها</button>
+ </nav>
+ <section id="dashboard" class="panel active">
+  <div class="grid">
+   <div class="card stat"><span class="label">محصولات نمونه</span><strong id="statCount">۵</strong></div>
+   <div class="card stat"><span class="label">محصولات سودده</span><strong class="good" id="statGood">۴</strong></div>
+   <div class="card stat"><span class="label">محصولات زیان‌ده</span><strong class="bad" id="statBad">۱</strong></div>
+   <div class="card stat"><span class="label">میانگین حاشیه سود</span><strong id="statMargin">—</strong></div>
+   <div class="card section"><h2>نگاهی سریع به وضعیت محصولات</h2><div id="dashProducts"></div></div>
+   <div class="card half"><h3>راهنمای استفاده</h3><p class="muted">از بخش «محاسبه سود» هزینه‌های یک محصول را وارد کن. در «شبیه‌ساز تخفیف» می‌توانی اثر درصدهای مختلف تخفیف را بررسی کنی.</p></div>
+   <div class="card half"><h3>مبنای محاسبه</h3><p class="muted">نتایج بر اساس هزینه‌های واردشده و کارمزد تخمینی هستند. هزینه‌های ثبت‌نشده، مالیات، مرجوعی و سایر هزینه‌های خارج از ورودی‌ها در نتیجه لحاظ نمی‌شوند.</p></div>
+  </div>
+ </section>
+ <section id="calculator" class="panel">
+  <div class="grid">
+   <div class="card half"><h2>ماشین‌حساب سود محصول</h2><p class="muted">اطلاعات را وارد کن تا سود برآوردی و نقطه سربه‌سر محاسبه شود.</p>
+    <div class="fields">
+     <div><label for="pname">نام محصول</label><input id="pname" value="محصول جدید"></div>
+     <div><label for="price">قیمت فروش (تومان)</label><input id="price" type="number" min="0" value="850000"></div>
+     <div><label for="cost">هزینه تأمین (تومان)</label><input id="cost" type="number" min="0" value="420000"></div>
+     <div><label for="pack">بسته‌بندی (تومان)</label><input id="pack" type="number" min="0" value="25000"></div>
+     <div><label for="ship">سهم هزینه ارسال (تومان)</label><input id="ship" type="number" min="0" value="20000"></div>
+     <div><label for="other">سایر هزینه‌ها (تومان)</label><input id="other" type="number" min="0" value="15000"></div>
+     <div><label for="fee">کارمزد تخمینی (درصد)</label><input id="fee" type="number" min="0" max="100" step=".1" value="2"></div>
+    </div>
+    <div class="actions"><button class="primary" id="calcBtn">محاسبه سود</button><button class="secondary" id="sendDiscount">بررسی تخفیف این محصول</button></div>
+   </div>
+   <div class="card half"><h2>نتیجه محاسبه</h2><div id="calcResult" class="result"><p class="muted">برای مشاهده نتیجه، دکمه محاسبه سود را بزن.</p></div><p class="muted">فرمول: سود برآوردی = قیمت فروش − مجموع هزینه‌های ثابت − کارمزد تخمینی فروش</p></div>
+  </div>
+ </section>
+ <section id="discount" class="panel">
+  <div class="grid">
+   <div class="card half"><h2>شبیه‌ساز تخفیف</h2><p class="muted">درصد تخفیف را تغییر بده و تأثیر آن را بر سود محصول ببین.</p>
+    <div class="fields">
+     <div><label for="dprice">قیمت اولیه (تومان)</label><input id="dprice" type="number" min="0" value="850000"></div>
+     <div><label for="dcost">مجموع هزینه ثابت (تومان)</label><input id="dcost" type="number" min="0" value="480000"></div>
+     <div><label for="dfee">کارمزد تخمینی (درصد)</label><input id="dfee" type="number" min="0" max="100" step=".1" value="2"></div>
+    </div>
+    <div class="range-row"><label for="discountRange">درصد تخفیف</label><b id="discountValue">۱۰٪</b></div>
+    <input id="discountRange" class="range" type="range" min="0" max="90" step="1" value="10">
+    <div class="actions"><button class="secondary" id="resetDiscount">بازنشانی نمونه</button></div>
+   </div>
+   <div class="card half"><h2>نتیجه شبیه‌سازی</h2><div id="discountResult" class="result"></div><p class="muted">حداکثر تخفیف امن در این دمو یعنی بیشترین تخفیفی که با هزینه‌های واردشده، سود را به کمتر از صفر نمی‌رساند؛ برای حفظ حاشیه سود هدف باید هدف جداگانه تعریف شود.</p></div>
+  </div>
+ </section>
+ <section id="products" class="panel">
+  <div class="card"><h2>فهرست محصولات نمونه</h2><p class="muted">محصولات زیر داده‌های فرضی هستند. برای محاسبه هر محصول، روی «محاسبه» بزن.</p><div class="tablewrap"><table><thead><tr><th>محصول</th><th>قیمت فروش</th><th>مجموع هزینه</th><th>سود برآوردی</th><th>حاشیه سود</th><th>وضعیت</th><th>عملیات</th></tr></thead><tbody id="productRows"></tbody></table></div></div>
+ </section>
+ <section id="reports" class="panel">
+  <div class="card"><h2>گزارش خلاصه محصولات</h2><p class="muted">گزارش بر اساس پنج محصول نمونه و هزینه‌های ثبت‌شده در همین دمو ساخته می‌شود.</p><div class="tablewrap"><table><thead><tr><th>محصول</th><th>سود برآوردی</th><th>حاشیه سود</th><th>وضعیت</th></tr></thead><tbody id="reportRows"></tbody></table></div><div class="actions"><button class="primary" id="csvBtn">دریافت گزارش CSV</button></div><p id="csvMsg" class="muted"></p></div>
+ </section>
+</main>
+<footer>سپر سود پرنزا · Parenza Profit Guard · دموی نمایشی مستقل</footer>
+<script>
+const fmt=n=>new Intl.NumberFormat('fa-IR',{maximumFractionDigits:0}).format(Math.round(n))+' تومان';
+const pct=n=>Number.isFinite(n)?new Intl.NumberFormat('fa-IR',{maximumFractionDigits:1}).format(n)+'٪':'—';
+const num=id=>Math.max(0,Number(document.getElementById(id).value)||0);
+const samples=[
+ {name:'کیف روزمره',price:850000,cost:420000,pack:25000,ship:20000,other:15000,fee:2},
+ {name:'ماگ سرامیکی',price:390000,cost:210000,pack:18000,ship:15000,other:5000,fee:2},
+ {name:'دفتر برنامه‌ریزی',price:280000,cost:190000,pack:12000,ship:10000,other:4000,fee:2},
+ {name:'چراغ مطالعه',price:760000,cost:510000,pack:22000,ship:25000,other:10000,fee:2},
+ {name:'کالای حاشیه سود پایین',price:300000,cost:275000,pack:12000,ship:10000,other:8000,fee:2}
+];
+function calc(x){const fixed=x.cost+x.pack+x.ship+x.other, feeRate=Math.min(x.fee,100)/100, fee=x.price*feeRate, profit=x.price-fixed-fee, margin=x.price>0?profit/x.price*100:0, breakEven=1-feeRate>0?fixed/(1-feeRate):Infinity;return {fixed,fee,profit,margin,breakEven};}
+function getForm(){return {name:document.getElementById('pname').value||'محصول بدون نام',price:num('price'),cost:num('cost'),pack:num('pack'),ship:num('ship'),other:num('other'),fee:num('fee')};}
+function showCalc(){const x=getForm(),r=calc(x),el=document.getElementById('calcResult');el.innerHTML=`<div class="resultgrid"><div>مجموع هزینه ثابت<b>${fmt(r.fixed)}</b></div><div>کارمزد تخمینی<b>${fmt(r.fee)}</b></div><div>سود برآوردی<b class="${r.profit>=0?'good':'bad'}">${fmt(r.profit)}</b></div><div>حاشیه سود<b>${pct(r.margin)}</b></div><div>نقطه سربه‌سر تقریبی<b>${Number.isFinite(r.breakEven)?fmt(r.breakEven):'قابل محاسبه نیست'}</b></div><div>قیمت فروش<b>${fmt(x.price)}</b></div></div><div class="warning ${r.profit>=0?'success':''}">${r.profit>=0?'با اطلاعات فعلی، فروش سود مثبت برآورد می‌شود.':'هشدار: با این قیمت و هزینه‌ها، محصول زیان‌ده برآورد می‌شود.'}</div>`;window.currentCalc=x;}
+function showDiscount(){const price=num('dprice'),fixed=num('dcost'),feeRate=Math.min(num('dfee'),100)/100,d=Number(document.getElementById('discountRange').value),sale=price*(1-d/100),fee=sale*feeRate,profit=sale-fixed-fee,margin=sale>0?profit/sale*100:0,breakEven=price>0?Math.max(0,Math.min(100,(1-fixed/(price*(1-feeRate)))*100)):0;document.getElementById('discountValue').textContent=pct(d);document.getElementById('discountResult').innerHTML=`<div class="resultgrid"><div>قیمت پس از تخفیف<b>${fmt(sale)}</b></div><div>مبلغ تخفیف<b>${fmt(price-sale)}</b></div><div>سود برآوردی<b class="${profit>=0?'good':'bad'}">${fmt(profit)}</b></div><div>حاشیه سود<b>${pct(margin)}</b></div><div>کارمزد تخمینی<b>${fmt(fee)}</b></div><div>حداکثر تخفیف تا سربه‌سر<b>${pct(breakEven)}</b></div></div><div class="warning ${profit>=0?'success':''}">${profit>=0?'این میزان تخفیف هنوز سود مثبت باقی می‌گذارد.':'این میزان تخفیف باعث زیان برآوردی می‌شود.'}</div>`;}
+function rowData(p){const r=calc(p);return {...p,...r};}
+function productTable(){const data=samples.map(rowData);document.getElementById('productRows').innerHTML=data.map((p,i)=>`<tr><td><b>${p.name}</b></td><td>${fmt(p.price)}</td><td>${fmt(p.fixed+p.fee)}</td><td class="${p.profit>=0?'good':'bad'}">${fmt(p.profit)}</td><td>${pct(p.margin)}</td><td><span class="pill ${p.profit<0?'bad':''}">${p.profit>=0?'سودده':'زیان‌ده'}</span></td><td><button class="secondary" onclick="loadProduct(${i})">محاسبه</button></td></tr>`).join('');document.getElementById('reportRows').innerHTML=data.map(p=>`<tr><td>${p.name}</td><td class="${p.profit>=0?'good':'bad'}">${fmt(p.profit)}</td><td>${pct(p.margin)}</td><td>${p.profit>=0?'سودده':'زیان‌ده'}</td></tr>`).join('');const good=data.filter(p=>p.profit>=0).length,bad=data.length-good,avg=data.reduce((s,p)=>s+p.margin,0)/data.length;document.getElementById('statCount').textContent=new Intl.NumberFormat('fa-IR').format(data.length);document.getElementById('statGood').textContent=new Intl.NumberFormat('fa-IR').format(good);document.getElementById('statBad').textContent=new Intl.NumberFormat('fa-IR').format(bad);document.getElementById('statMargin').textContent=pct(avg);document.getElementById('dashProducts').innerHTML=data.map(p=>`<div style="margin:12px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:12px"><b>${p.name}</b><span class="${p.profit>=0?'good':'bad'}">${fmt(p.profit)}</span></div><div class="bar"><span style="width:${Math.max(0,Math.min(100,p.margin))}%"></span></div></div>`).join('');}
+window.loadProduct=i=>{const p=samples[i];for(const k of ['name','price','cost','pack','ship','other','fee'])document.getElementById(k==='name'?'pname':k).value=p[k];document.querySelector('[data-tab="calculator"]').click();showCalc();};
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
+document.getElementById('calcBtn').addEventListener('click',showCalc);
+document.getElementById('sendDiscount').addEventListener('click',()=>{const x=getForm();document.getElementById('dprice').value=x.price;document.getElementById('dcost').value=x.cost+x.pack+x.ship+x.other;document.getElementById('dfee').value=x.fee;document.querySelector('[data-tab="discount"]').click();showDiscount();});
+['dprice','dcost','dfee','discountRange'].forEach(id=>document.getElementById(id).addEventListener('input',showDiscount));
+document.getElementById('resetDiscount').addEventListener('click',()=>{document.getElementById('dprice').value=850000;document.getElementById('dcost').value=480000;document.getElementById('dfee').value=2;document.getElementById('discountRange').value=10;showDiscount();});
+document.getElementById('csvBtn').addEventListener('click',()=>{const rows=[['محصول','قیمت فروش','مجموع هزینه ثابت','کارمزد تخمینی','سود برآوردی','حاشیه سود'],...samples.map(p=>{const r=calc(p);return [p.name,p.price,r.fixed,r.fee,Math.round(r.profit),r.margin.toFixed(1)+'%'];})];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='parenza-profit-report.csv';a.click();URL.revokeObjectURL(url);document.getElementById('csvMsg').textContent='فایل گزارش CSV آماده شد.';});
+productTable();showCalc();showDiscount();
+</script>
+</body>
+</html>
